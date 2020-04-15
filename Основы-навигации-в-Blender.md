@@ -29,7 +29,7 @@
 # С окнами можно производить следующие действия:
 1) **Размер** любого окна можно изменить, для этого необходимо навести курсор мыши к границе любого из окон (при этом появляется характерная стрелка) и, зажав левую кнопку мыши, потянуть за появившуюся двойную стрелку.
 
-![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/scale.png)
+![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/scale.png) 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/scale_1.png)
 
 2) Тип любого окна можно изменить, для этого необходимо знать, что:  
