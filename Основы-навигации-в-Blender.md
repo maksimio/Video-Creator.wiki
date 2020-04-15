@@ -13,6 +13,7 @@
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/3d_viewport_n.png "Окно 3Д вида (после нажатия N)")  
 # Шаг 3  
 Левым щелчком мыши выбираем вкладку c названием аддона. Аддон готов к использованию.
+  
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/addon.png "Аддон готов к использованию")
 # С окнами можно производить следующие действия:
 
