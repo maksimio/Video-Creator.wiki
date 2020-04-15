@@ -41,7 +41,7 @@
 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/split_1.png "Курсор наведен на границу окон")
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/split_2.png "После нажатия правой клавиши появилось следующее меню")
-![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/split_3.png)
+![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/split_3.png "После выбора пункта Vertical Split появилась вертикальная линия")
 > Если во время работы, вы случайно закрыли не то окно, вам необходимо выполнить действия из пункта 3, а далее воспользоваться знаниями из пункта 2 и затем заменить тип только что созданного окна на тот, который нужен.
 # Чтобы добраться до любой точки сцены используют следующие действия:
 
