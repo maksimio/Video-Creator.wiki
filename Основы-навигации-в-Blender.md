@@ -19,7 +19,7 @@
 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel.png)
 
-![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel_2.png)  
+![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel_2.png "Большая стрелка указывает направление движения курсора мыши")  
 # Шаг 3  
 Левым щелчком мыши выбираем вкладку c названием аддона. Аддон готов к использованию.
   
