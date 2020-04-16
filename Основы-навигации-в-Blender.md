@@ -8,12 +8,13 @@
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/Splash_Screen.png "Стартовое окно (Splash Screen)")
 
 ## Шаг 2
+### 1 способ
 Чтобы открыть вкладку с аддоном, переместите курсор мыши в область окна 3Д вида и нажмите клавишу `N` на клавиатуре, после чего в правом верхнем углу этого окна появится соответствующая панель.
     
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/3d_viewport.png "Окно 3Д вида (до нажатия N)")
 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/3d_viewport_n.png "Окно 3Д вида (после нажатия N)")
-
+### 2 способ
 Можно открыть боковую панель и с помощью мыши, для этого наведите курсор мыши на соответствующий знак в правом верхнем углу окна 3Д вида (курсор мыши примет вид двойной стрелки) и с зажатой левой клавишей мыши откройте панель.  
 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel.png)
