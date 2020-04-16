@@ -30,7 +30,7 @@
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/scale.png) 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/scale_1.png)
 
-2) Тип любого окна можно изменить, для этого необходимо знать, что в левом верхнем углу каждого окна располагается иконка, которая позволяет изменять тип окна.  
+2) Тип любого окна можно изменить, для этого необходимо знать, что в левом верхнем углу каждого окна располагается иконка, которая позволяет изменять тип окна. Левый щелчок мыши по данной иконке откроет меню со всеми окнами, доступными в 3д редакторе.  
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/window_type.png)  
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/window_type_1.png) 
 
