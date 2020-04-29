@@ -13,17 +13,17 @@
     
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/3d_viewport.png "Окно 3Д вида (до нажатия N)")
 
-![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/3d_viewport_n.png "Окно 3Д вида (после нажатия N)")
+![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/3d_viewport_n_v2.png "Окно 3Д вида (после нажатия N)")
 ### 2 способ
 Можно открыть боковую панель и с помощью мыши, для этого наведите курсор мыши на соответствующий знак в правом верхнем углу окна 3Д вида (курсор мыши примет вид двойной стрелки) и с зажатой левой клавишей мыши откройте панель.  
 
 ![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel.png)
 
-![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel_2.png "Большая стрелка указывает направление движения курсора мыши")
+![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/panel_2_v2.png "Большая стрелка указывает направление движения курсора мыши")
 ## Шаг 3  
 Левым щелчком мыши выберете вкладку c названием аддона. Аддон готов к использованию.
 
-![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/addon.png "Аддон готов к использованию")
+![](https://raw.githubusercontent.com/maksimio/Video-Creator/master/img/addon_v2.png "Аддон готов к использованию")
 # Работа с окнами и ориентация в окне 3Д вида
 Рассмотрим сначала, как манипулировать окнами в Blender3D, а затем как управлять камерой вида (по сути перемещаться по сцене). Последний вопрос является очень важным, поскольку именно так осуществляется смена ракурса, правильный выбор которого поможет пользователю достигнуть желаемого результата.
 ## С окнами можно производить следующие действия:
